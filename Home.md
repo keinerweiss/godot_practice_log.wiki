@@ -10,7 +10,7 @@
 * Walk and run
 * Use a controller
 * Make a trail when running
-* Double jump
+* [[Double jump|2D-Double-Jump]]
 
 ## For adventure
 
