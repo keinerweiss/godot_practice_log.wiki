@@ -9,7 +9,7 @@
   * Get faster 
 * Walk and run
 * Use a controller
-* Make a trail when running
+* [[Make a trail when running|2D-Make-a-trail-when-running]]
 * [[Double jump|2D-Double-Jump]]
 
 ## For adventure
