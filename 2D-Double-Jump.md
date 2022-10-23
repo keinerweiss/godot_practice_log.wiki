@@ -6,6 +6,8 @@ Therefor:
 `motion.y -= motion.y+JUMP_SPEED`
 
 ```python
+var jumpsInProgress = 0
+
 func apply_gravity():
 	if not is_on_floor():
 		motion.y += GRAVITY
