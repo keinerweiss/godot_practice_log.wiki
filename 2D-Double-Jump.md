@@ -12,7 +12,9 @@ func apply_gravity():
 		pass
 	elif is_on_ceiling():
 		motion.y = 1
-	elif motion.y > 0: # implies "not on ceiling" and also "on floor". Always stick to floor.
+	elif motion.y > 0: 
+		# implies "not on ceiling" and also "on floor". 
+		# Always stick to floor.
 		jumpsInProgress = 0
 		motion.y =  0
 
