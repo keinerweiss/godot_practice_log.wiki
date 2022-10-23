@@ -1,5 +1,5 @@
-Add a Particle System to the Player Node.
-Put it to zero gravity
+Add a Particle System to the Player Node.  
+Put it to zero gravity.  
 Unset "Drawing - Local Coords" disconnects the particles from the emitter position
 
 ```python
