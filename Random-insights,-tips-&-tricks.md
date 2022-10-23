@@ -7,4 +7,4 @@ This is a collection of issues and solutions that are too short and disconnected
 > Particle System: Drawing - Local Coords = off
 
 **Make particles fade**
-ParticlesMaterial - Color - ColorRamp - Gradient. Go from white+alpha:255 to white+alpha:0
+> ParticlesMaterial - Color - ColorRamp - Gradient. Go from white+alpha:255 to white+alpha:0
