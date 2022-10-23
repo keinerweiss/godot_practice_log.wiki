@@ -3,7 +3,7 @@
 ## For jump and run
 
 * A smooth turnaround
-* Collect ability
+* [[Collect ability|Collect-ability-with-wear-off-time]]
 * Use ability 
   * special fires
   * Get faster 
