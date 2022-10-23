@@ -5,7 +5,7 @@ When only **JUMP_SPEED** is added to **motion** the added jump height gets small
 Therefor:
 `motion.y -= motion.y+JUMP_SPEED`
 
-```
+```python
 func apply_gravity():
 	if not is_on_floor():
 		motion.y += GRAVITY
