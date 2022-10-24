@@ -1,4 +1,4 @@
-Controller Keys have to be defined in the Project settings.
+Controller Keys have to be defined in the Project settings and are addressed like keyboard keys with the exception of the sticks. They can have a value between 0 and the max depending on how far turned.
 
 Usually max left is 0.5 and max right is also 0.5 but left should go negative.
 
