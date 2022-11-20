@@ -11,6 +11,7 @@
 * [[Use a controller|2D-Using-a-controller]]
 * [[Make a trail when running|2D-Make-a-trail-when-running]]
 * [[Double jump|2D-Double-Jump]]
+* [[2D Shoot using look direction and mouse|2D-Shoot-using-look-direction-and-mouse]]
 
 ## For adventure
 
